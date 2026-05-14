@@ -1,0 +1,13 @@
+<h1 class="tt" style="text-align: center;">ITEMS</h1>
+<div class="container text-center">
+  <div class="row">
+    @for (item of data; track item.id) {
+  <div class="col">
+      <app-item-card [item]="item"></app-item-card>
+    </div>
+} @empty {
+  <li>There are no items.</li>
+}
+
+  </div>
+</div>

@@ -1,0 +1,9 @@
+<div class="card" style="width: 18rem;">
+  <img src={{Product.image}} class="card-img-top" alt="...">
+  <div class="card-body text center">
+    <h5 class="card-title fw-bold">{{Product.name}}</h5>
+    <p class="card-text text-muted">{{Product.description}}</p>
+    <p class="card-text"><strong>${{Product.price | number:'1.2-2'}}</strong></p>
+    <a href="#" class="btn btn-primary">Add to Cart</a>
+  </div>
+</div>

@@ -1,0 +1,9 @@
+<div class="card" style="width: 18rem;" [routerLink]="['/details', item.id]">
+  <img src="{{ item.image }}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{ item.title }}</h5>
+    <p class="card-text">{{ item.description }}</p>
+    <p class="card-text"><strong>${{ item.price }}</strong></p>
+    <a href="#" class="btn btn-primary" routerLink="/details">Add to Cart</a>
+  </div>
+</div>
